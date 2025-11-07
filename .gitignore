@@ -1,1 +1,11 @@
-*__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+
+runs/detect/weights/
+flash-attention/
+*.pt
