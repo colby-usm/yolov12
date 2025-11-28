@@ -1,6 +1,15 @@
-train: /home/colby/self_driving_data/images/train/
-val: /home/colby/self_driving_data/images/val/
-test: /home/colby/self_driving_data/images/test/
+#train: /home/colby/self_driving_data/images/train/
+#val: /home/colby/self_driving_data/images/val/
+#test: /home/colby/self_driving_data/images/test/
+
+#nc: 5
+#names: ['car', 'truck', 'pedestrian', 'bicyclist', 'light']
+
+
+
+train: /home/colby/soda_d_updated/images/train/
+val: /home/colby/soda_d_updated/images/val/
+test: /home/colby/soda_d_updated/images/test/
 
 nc: 5
 names: ['car', 'truck', 'pedestrian', 'bicyclist', 'light']

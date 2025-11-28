@@ -206,6 +206,7 @@ class BaseTrainer:
         else:
             self._do_train(world_size)
 
+
     def _setup_scheduler(self):
         """Initialize training learning rate scheduler."""
         if self.args.cos_lr:
